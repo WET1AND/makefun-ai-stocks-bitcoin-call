@@ -1,4 +1,4 @@
-// Revision after length check: 167/180, kept.
+// Revision after running the entry: 167/180 verified, kept.
 // Entry: AI stocks or Bitcoin, one line, cap 180 chars.
 // Six candidates were self-ranked in candidates.md;
 // the capex-versus-scarcity line won on conviction.
